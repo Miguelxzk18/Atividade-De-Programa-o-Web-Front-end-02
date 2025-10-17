@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #331F19; 
+}
+.container {
+    text-align: center;
+    background-color: #CBBBA7;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    border: 2px solid #8B7D70;
+}
+h1 {
+    color: #331F19;
+}
+p {
+    color: #331F19;
+    font-size: 1.1em;
+}
+button {
+    background-color: #60041A;
+    color: #F4F0EA;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #A34743;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+ul li {
+    background-color: #F4F0EA;
+    color: #331F19;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+}
+.botao-excluir { 
+    background-color: #8B7D70;
+    color: #F4F0EA;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+.botao-excluir:hover {
+    background-color: #331F19;
+}
+.botao-editar {
+    background-color: #007BFF; /* Um tom de azul */
+    color: #F4F0EA;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+    margin-right: 5px; /* Adiciona um espaço entre os botões */
+}
+.botao-editar:hover {
+    background-color: #0056b3;
+}
+.input-edicao {
+    flex-grow: 1; /* Faz o input ocupar o espaço disponível */
+    padding: 5px;
+    border: 1px solid #8B7D70;
+    border-radius: 4px;
+    font-size: 1em;
+}
+ul li span {
+    margin-right: 10px;
+}
+/* Estilo para o campo de entrada */
+input[type="text"] {
+    padding: 10px;
+    width: 80%;
+    max-width: 500px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #8B7D70;
+    border-radius: 5px;
+    font-size: 1em;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+input[type="text"]:focus {
+    border-color: #60041A;
+    box-shadow: inset 0 2px 4px rgba(96, 4, 26, 0.3);
+}
+.mensagem-sucesso { /* Adicionado */
+    color: #2e7d32;
+    font-weight: bold;
+}
+.mensagem-erro {/* Adicionado */
+    color: #C62828;
+    font-weight: bold;
+}
+/* Estilo para os botões de mover */
+.botao-mover {
+    background-color: #6c757d; /* Um tom de cinza */
+    color: white;
+    padding: 5px 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em; /* Deixa as setas um pouco maiores */
+    line-height: 1; /* Melhora o alinhamento vertical da seta */
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.botao-mover:hover {
+    background-color: #5a6268;
+}
+/* Novo container para o conteúdo da tarefa (imagem + texto) */
+.conteudo-tarefa {
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* Faz com que ocupe o espaço disponível */
+    text-align: left; /* Alinha o texto à esquerda */
+}
+
+/* Estilo para a imagem dentro da tarefa */
+.imagem-tarefa {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    margin-right: 15px; /* Espaço entre a imagem e o texto */
+    object-fit: cover; /* Garante que a imagem não fique distorcida */
+}
+
+/* Pequeno ajuste no input de arquivo */
+input[type="file"] {
+    display: block;
+    margin: 10px auto;
+}
